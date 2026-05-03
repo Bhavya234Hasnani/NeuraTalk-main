@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+psycopg2-binary
+python-dotenv
+qdrant-client
+torch==2.2.2
+numpy<2.0
+sentence-transformers==2.7.0
+google-generativeai
+passlib[bcrypt]
+python-jose[cryptography]
+email-validator
